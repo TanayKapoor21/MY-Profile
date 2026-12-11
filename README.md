@@ -1,25 +1,118 @@
-# MY-Profile
-<h1 align="center">Hi 👋, I'm Tanay Kapoor</h1>
-<h3 align="center">ASPIRING DATA ANALYST</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanaykapoor21&label=Profile%20views&color=0e75b6&style=flat" alt="tanaykapoor21" /> </p>
+# Hi, I'm Tanay Kapoor 👋
 
-- 🔭 I’m currently working on [A/B TEST ANALYSE](https://github.com/TanayKapoor21/CODE-ALPHA-TASK/blob/main/AB%20TEST%20ANALYSIS%20(TASK-3).ipynb)
+### Software Engineer · Backend & AI Engineer
 
-- 🌱 I’m currently learning **ADVANCE PYTHON**
+*Building AI-powered backend systems, scalable APIs, and intelligent data platforms.*
 
-- 👨‍💻 All of my projects are available at [https://github.com/TanayKapoor21/](https://github.com/TanayKapoor21/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanaykapoor21.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanaykapoor21.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tanay--kapoor--21t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanay-kapoor-21t)
+[![Email](https://img.shields.io/badge/Email-tanaykapoor21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanaykapoor21@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-TanayKapoor21-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/TanayKapoor21)
+[![HackerRank](https://img.shields.io/badge/HackerRank-TanayKapoor21-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/TanayKapoor21)
 
-- 💬 Ask me about **MY UPCOMING ADVENTURES**
+![Profile Views](https://komarev.com/ghpvc/?username=TanayKapoor21&label=Profile+Views&color=6C63FF&style=flat)
 
-- 📫 How to reach me **tanaykapoor21@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tanay-kapoor-21t" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tanay-kapoor-21t" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/tanaykapoor21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="tanaykapoor21" height="30" width="40" /></a>
-<a href="https://discord.gg/7745" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="7745" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## 🧑‍💻 About Me
+
+I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap University, Gurugram** (CGPA 8.5), focused on **software development, backend APIs, and data engineering**.
+
+- ⚡ I design robust **REST APIs with FastAPI** and tune **PostgreSQL / MongoDB** for performance
+- ☁️ I deploy services on **AWS and Azure** and build **ETL / ingestion pipelines**
+- 🤖 I build **AI applications** and automation workflows that simplify complex operations
+- 🔭 Currently working as a **Software Developer at RZOLUT**
+- 🚀 **Open to full-time roles** in Software Engineering, Backend, AI/ML, and Data Engineering
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-000000?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
+| **AI & ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
+| **Data Engineering** | ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat&logo=apachehive&logoColor=black) ![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) |
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) |
+
+---
+
+## 💼 Experience
+
+| Role | Company | Duration |
+|---|---|---|
+| **Software Developer** | RZOLUT | May 2026 – Present |
+| **Software Engineer Intern** | Mantrika.ai | Feb 2026 – Apr 2026 |
+| **Data Science Intern** | RZOLUT | Jun 2024 – Nov 2025 |
+| **AI Intern** | Xarpie Labs | Jul 2025 – Oct 2025 |
+| **Data Science Intern** | Jyesta Corporate Entity | Jul 2025 – Sep 2025 |
+
+**Highlights**
+- Architected high-performance backend systems and modular microservices with **FastAPI** and **Python**
+- Optimized schemas and queries in **PostgreSQL** and **MongoDB**, improving data retrieval and response times
+- Built asynchronous background workers and distributed scraping pipelines (**Scrapy**) for automated data ingestion
+- Developed and deployed ML classification models and ETL pipelines on large unstructured datasets
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**LifePilot AI**](https://github.com/TanayKapoor21/LifePilot-AI) | Personal operating system with a predictive "life twin" simulation engine, AI feedback loops, and cognitive brain-training games | `React` `FastAPI` `PostgreSQL` `Zustand` `TailwindCSS` |
+| [**AgriSage**](https://github.com/TanayKapoor21/AGRISAGE) | Multilingual AI agriculture platform for crop recommendation, soil health monitoring, and yield prediction | `Python` `ML` `SQL` `React` |
+| [**EWWW – Waste Classifier**](https://github.com/TanayKapoor21/eco-way-to-waste-free-world) | AI waste classification and routing app with computer vision, a GPT-based assistant, recycling-center maps, and a carbon-footprint tracker | `Python` `Vision API` `MongoDB` `GPT-4` |
+| [**FitBlast**](https://github.com/TanayKapoor21/FITBLAST-FITLIFE-APP) | Full-stack fitness tracker with JWT authentication and a structured MySQL schema | `Java` `MySQL` `Node.js` `HTML/CSS` |
+| [**FingerCanvas**](https://github.com/TanayKapoor21/FingerCanvas) | Real-time hand-tracking drawing app using gestures | `Python` `OpenCV` `MediaPipe` |
+| [**AI Resume Checker Chatbot**](https://github.com/TanayKapoor21/AI-Resume-Checker-Chatbot) | LLM-powered chatbot that analyzes resumes and gives structured feedback | `Python` `LLM` |
+| **YouTube Global Data Analysis** | Big-data analysis with Pig and Hive; Spark MLlib models for revenue and growth prediction (~85% accuracy) | `Pig` `Hive` `Spark` `Cloudera` |
+
+---
+
+## 🏆 Achievements
+
+- 🥉 **3rd Prize**, Engage 5.0 Hackathon: AgriSage
+- 🥉 **3rd Place**, Hackverse 2025: EWWW
+- 🏅 **CII R4 Award**: smart agriculture technology
+- 🎯 **Top 5 Finalist**, Smart India Hackathon (internal round)
+- 🥇 **HackerRank Gold Badges**: Python and SQL
+
+---
+
+## 🎓 Education & Certifications
+
+**B.Tech CSE (Data Science)**, The NorthCap University, Gurugram · 2022 – 2026 · CGPA 8.5
+
+AWS Certified Data Engineering · Microsoft AI-900 (Azure AI Fundamentals) · MongoDB Fundamentals · Oracle Java Fundamentals · Google Cloud (Earth Engine, Data) · IBM Data Analysis with Python · University of Michigan Applied Data Science with Python
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Tanay's GitHub stats](https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=TanayKapoor21&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+I'm open to **Software Engineering, Backend, AI Engineering, ML, and Data Engineering** roles. Reach out at **tanaykapoor21@gmail.com** or on [LinkedIn](https://linkedin.com/in/tanay-kapoor-21t).
+
+<div align="center">
+
+⭐ *If you like something here, drop a star!*
+
+</div>
