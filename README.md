@@ -2,9 +2,9 @@
 
 # Hi, I'm Tanay Kapoor 👋
 
-### Software Engineer · Backend & AI Engineer
+### Software Engineer · Backend, Full-Stack & AI
 
-*Building AI-powered backend systems, scalable APIs, and intelligent data platforms.*
+*Building LLM-powered data pipelines, scalable APIs, and full-stack applications.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tanaykapoor21.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanaykapoor21.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tanay--kapoor--21t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanay-kapoor-21t)
@@ -20,13 +20,15 @@
 
 ## 🧑‍💻 About Me
 
-I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap University, Gurugram** (CGPA 8.5), focused on **software development, backend APIs, and data engineering**.
+I'm a **Software Engineer at RZOLUT** and a Computer Science Engineering graduate of **The NorthCap University, Gurugram** (CGPA 8.5), focused on **backend APIs, full-stack development, and data engineering**.
 
-- ⚡ I design robust **REST APIs with FastAPI** and tune **PostgreSQL / MongoDB** for performance
-- ☁️ I deploy services on **AWS and Azure** and build **ETL / ingestion pipelines**
-- 🤖 I build **AI applications** and automation workflows that simplify complex operations
-- 🔭 Currently working as a **Software Developer at RZOLUT**
-- 🚀 **Open to full-time roles** in Software Engineering, Backend, AI/ML, and Data Engineering
+- 🤖 I build **LLM-powered agentic pipelines** that extract structured data from the web, with human-in-the-loop review
+- 🔔 I integrate **real-time notification systems** with **Novu, WebSockets and AWS SQS** workers
+- ⚡ I design **REST APIs with FastAPI** and build **React.js** interfaces on top of them
+- 🗄️ I work with **PostgreSQL, MongoDB and ClickHouse**, and build **Scrapy / Playwright** scraping and ETL pipelines
+- ☁️ I use **AWS, Docker and Bitbucket Pipelines** for deployment workflows
+- 🔭 Currently a **Software Engineer at RZOLUT** (full-time since Aug 2026)
+- 🚀 **Open to opportunities** in Software Engineering, Backend, AI/ML, and Data Engineering
 
 ---
 
@@ -34,13 +36,13 @@ I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap Univers
 
 | Category | Technologies |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-000000?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
-| **AI & ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
-| **Data Engineering** | ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat&logo=apachehive&logoColor=black) ![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) |
-| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-000000?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat) ![Novu](https://img.shields.io/badge/Novu-000000?style=flat) ![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF4F8B?style=flat&logo=amazonsqs&logoColor=white) ![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat&logo=jinja&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black) |
+| **AI & ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![LLM Integrations](https://img.shields.io/badge/LLM_Integrations-6C63FF?style=flat) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6C63FF?style=flat) |
+| **Data Engineering** | ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat&logo=apachehive&logoColor=black) ![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white) |
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white) ![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=flat&logo=poetry&logoColor=white) ![AWS SES](https://img.shields.io/badge/AWS_SES-DD344C?style=flat&logo=amazonaws&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat&logo=antdesign&logoColor=white) ![CKEditor](https://img.shields.io/badge/CKEditor-0287D0?style=flat) |
 
 ---
 
@@ -48,6 +50,20 @@ I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap Univers
 
 | Role | Company | Duration |
 |---|---|---|
+| **Software Engineer** | RZOLUT | Aug 2026 – Present |
+| **Software Engineer Intern** | RZOLUT | May 2026 – Jul 2026 |
+| **Software Engineer Intern** | Mantrika.ai | Feb 2026 – Apr 2026 |
+| **AI Intern** | Xarpie Labs | Dec 2025 – Feb 2026 |
+| **Data Science Intern** | RZOLUT | Jun 2024 – Nov 2025 |
+| **Data Science Intern** | Jyesta Corporate Entity | Jul 2025 – Sep 2025 |
+
+**Highlights**
+- Designed and built an **LLM-powered agentic pipeline** in Python for automated web data extraction, with structured JSON output and a human-in-the-loop review fallback
+- Integrated **Novu** real-time notifications into a **React.js + FastAPI** application using **WebSockets** and **AWS SQS** workers, validating batching, acknowledgement and duplicate handling
+- Developed full-stack features with **React.js, Ant Design, FastAPI and REST APIs**, including dynamic forms, a rich-text editor with @mentions, and third-party API integrations
+- Built **Scrapy / Playwright** scraping workflows and **PostgreSQL (JSONB)** data pipelines with staging tables and cross-environment migration
+
+---|---|---|
 | **Software Developer** | RZOLUT | May 2026 – Present |
 | **Software Engineer Intern** | Mantrika.ai | Feb 2026 – Apr 2026 |
 | **Data Science Intern** | RZOLUT | Jun 2024 – Nov 2025 |
@@ -94,18 +110,7 @@ AWS Certified Data Engineering · Microsoft AI-900 (Azure AI Fundamentals) · Mo
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-![Tanay's GitHub stats](https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=TanayKapoor21&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 ## 📫 Let's Connect
 
